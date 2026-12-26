@@ -1,3 +1,13 @@
+// ==UserScript==
+// @name        Krillion streak
+// @namespace   https://github.com/zentonik
+// @match       https://krillion.io/*
+// @grant       none
+// @version     1.0
+// @author      Zenton
+// @description unlock streaks icons without having the streak
+// ==/UserScript==
+
 function tier(which) {
     var buttons = document.querySelectorAll('button[class*="CharacterControl-module__6oQ2ua__key"]');
 
@@ -10,14 +20,14 @@ function tier(which) {
             if (pic && pic.src.indexOf(which) !== -1) {
                 button = buttons[i];
                 break;
-             }
+            }
         }
     }
-}
-if (!button) {
+
+    if (!button) {
     console.log("cant find tier" + which);
     return;
-}
+    }
 
 var keys = Object.keys(button);
 var reactKey = null;
@@ -35,6 +45,7 @@ if (props && props.onClick) {
         preventDefault: function() {},
         stopPropagation: function() {}
     });
+}
 }
 
 window.tier = tier;
