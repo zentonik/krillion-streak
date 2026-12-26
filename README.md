@@ -16,7 +16,7 @@ tier(3)                    // Deepcut
 tier(4)                    // Evil Krill White
 tier(5)                    // Hackmanite
 tier(6)                    // Fossil Krill
-tier(7)                    // Tiger Mantis
+tier(7)                    // Mantis Shrimp ( Tiger Mantis )
 tier(8)                    // Leviathan
 
 tier("schooler")
